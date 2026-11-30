@@ -12695,7 +12695,7 @@
     "promos": {}
   },
   "FRESH_MARKET_AND_SUPER_DOSH:9": {
-    "fetchedAt": "2026-11-29T00:44:35.445458+00:00",
+    "fetchedAt": "2026-11-30T01:26:45.256371+00:00",
     "promos": {}
   },
   "HAZI_HINAM:201": {
@@ -12811,11 +12811,11 @@
     "promos": {}
   },
   "MAAYAN_2000:27": {
-    "fetchedAt": "2026-11-29T00:44:32.585465+00:00",
+    "fetchedAt": "2026-11-30T01:26:41.868534+00:00",
     "promos": {}
   },
   "MAAYAN_2000:28": {
-    "fetchedAt": "2026-11-29T00:44:32.745641+00:00",
+    "fetchedAt": "2026-11-30T01:26:45.814389+00:00",
     "promos": {}
   },
   "MAAYAN_2000:29": {
@@ -12831,7 +12831,7 @@
     "promos": {}
   },
   "MAAYAN_2000:38": {
-    "fetchedAt": "2026-11-28T08:23:38.230426+00:00",
+    "fetchedAt": "2026-11-30T01:26:45.909357+00:00",
     "promos": {}
   },
   "MAAYAN_2000:39": {
@@ -12855,7 +12855,7 @@
     "promos": {}
   },
   "MAAYAN_2000:45": {
-    "fetchedAt": "2026-11-28T08:23:31.671620+00:00",
+    "fetchedAt": "2026-11-30T01:26:41.807412+00:00",
     "promos": {}
   },
   "MAAYAN_2000:5": {
@@ -12863,7 +12863,7 @@
     "promos": {}
   },
   "MAAYAN_2000:6": {
-    "fetchedAt": "2026-11-29T00:44:32.555197+00:00",
+    "fetchedAt": "2026-11-30T01:26:45.956084+00:00",
     "promos": {}
   },
   "MAAYAN_2000:60": {
@@ -16106,7 +16106,7 @@
     "promos": {}
   },
   "SUPER_SAPIR:261": {
-    "fetchedAt": "2026-11-28T18:11:59.940738+00:00",
+    "fetchedAt": "2026-11-30T01:26:41.919133+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:264": {
@@ -16146,7 +16146,7 @@
     "promos": {}
   },
   "SUPER_SAPIR:42": {
-    "fetchedAt": "2026-11-29T00:44:32.623798+00:00",
+    "fetchedAt": "2026-11-30T01:26:42.165957+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:43": {
@@ -16154,7 +16154,7 @@
     "promos": {}
   },
   "SUPER_SAPIR:44": {
-    "fetchedAt": "2026-11-29T00:44:32.635147+00:00",
+    "fetchedAt": "2026-11-30T01:26:41.882636+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:46": {
@@ -16162,7 +16162,7 @@
     "promos": {}
   },
   "SUPER_SAPIR:47": {
-    "fetchedAt": "2026-11-29T00:44:32.789714+00:00",
+    "fetchedAt": "2026-11-30T01:26:42.291861+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:48": {
@@ -16274,7 +16274,7 @@
     "promos": {}
   },
   "SUPER_YUDA:216": {
-    "fetchedAt": "2026-11-29T00:44:37.286013+00:00",
+    "fetchedAt": "2026-11-30T01:26:48.899711+00:00",
     "promos": {}
   },
   "SUPER_YUDA:217": {
@@ -60754,49 +60754,27 @@
     }
   },
   "YELLOW:604": {
-    "fetchedAt": "2026-11-29T00:44:35.975665+00:00",
+    "fetchedAt": "2026-11-30T01:26:46.209733+00:00",
     "promos": {
-      "aussie-lemonade": [
-        {
-          "clubOnly": false,
-          "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
-          "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
-          "maxQuantity": null,
-          "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
-          "terms": null
-        },
-        {
-          "clubOnly": true,
-          "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
-          "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
-          "maxQuantity": null,
-          "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
-          "terms": null
-        }
-      ],
       "green-zero": [
         {
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60805,20 +60783,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60827,20 +60805,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60849,20 +60827,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60871,20 +60849,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60893,20 +60871,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60915,20 +60893,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60937,20 +60915,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60959,20 +60937,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ],
@@ -60981,20 +60959,20 @@
           "clubOnly": false,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2ב20",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         },
         {
           "clubOnly": true,
           "description": "מונסטר משקה אנרגיה פחית 500 מ ל 2 ב 18-",
           "discountRate": null,
-          "endsAt": "2026-11-29T23:59:00.000",
+          "endsAt": "2027-01-03T23:59:00.000",
           "maxQuantity": null,
           "minQuantity": 2,
-          "startsAt": "2026-10-05T00:00:00.000",
+          "startsAt": "2026-11-30T00:00:00.000",
           "terms": null
         }
       ]
