@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:27:35.095602+00:00",
+  "generated_at": "2026-12-04T10:36:15.892724+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -30,31 +30,31 @@
     "HET_COHEN_NEW_SOURCE",
     "WOLT"
   ],
-  "store_count": 1424,
-  "total_observations": 2604513,
-  "observations_this_run": 10160,
+  "store_count": 1423,
+  "total_observations": 2614489,
+  "observations_this_run": 9976,
   "listings_per_variant": {
-    "ultra": 1172,
-    "ultra-paradise": 944,
+    "ultra": 1173,
+    "mango-loco": 817,
     "ultra-fiesta": 567,
-    "mango-loco": 814,
-    "full-zero": 424,
-    "original": 1193,
+    "full-zero": 423,
+    "ultra-paradise": 950,
+    "original": 1192,
     "ultra-peachy-keen": 444,
-    "strawberry": 669,
-    "rossi": 160,
-    "pipeline-punch": 538,
+    "strawberry": 672,
+    "rossi": 161,
+    "pipeline-punch": 540,
     "monarch": 398,
-    "green-zero": 469,
-    "aussie-lemonade": 355
+    "green-zero": 471,
+    "aussie-lemonade": 360
   },
   "depletion_breakdown": {
-    "slowing": 3057,
-    "healthy": 4581,
-    "insufficient_data": 406,
-    "likely_out": 103
+    "healthy": 4819,
+    "slowing": 2850,
+    "insufficient_data": 417,
+    "likely_out": 82
   },
-  "live_listings": 8147,
+  "live_listings": 8168,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
     "Super Pharm": 256,
@@ -71,10 +71,10 @@
     "Fresh Market And Super Dosh": 39,
     "Super Yuda": 26,
     "Wolt": 25,
-    "Zol Vebegadol": 21,
+    "Zol Vebegadol": 22,
     "City Market Kiryatgat": 21,
     "Osher Ad": 20,
-    "Maayan 2000": 18,
+    "Maayan 2000": 16,
     "Yohananof": 15,
     "King Store": 13,
     "Bareket": 11,
@@ -90,7 +90,7 @@
       "min": 8.5,
       "median": 8.5,
       "max": 8.9,
-      "listings": 88
+      "listings": 87
     },
     "City Market Kiryatgat": {
       "min": 10.9,
@@ -102,7 +102,7 @@
       "min": 9.9,
       "median": 9.9,
       "max": 12.9,
-      "listings": 774
+      "listings": 775
     },
     "Fresh Market And Super Dosh": {
       "min": 9.5,
@@ -126,13 +126,13 @@
       "min": 9.5,
       "median": 9.5,
       "max": 10.5,
-      "listings": 71
+      "listings": 69
     },
     "Maayan 2000": {
       "min": 7.5,
       "median": 8.5,
       "max": 8.5,
-      "listings": 54
+      "listings": 56
     },
     "Mahsani Ashuk New Source": {
       "min": 7.3,
@@ -150,7 +150,7 @@
       "min": 6.9,
       "median": 7.5,
       "max": 7.5,
-      "listings": 57
+      "listings": 58
     },
     "Polizer": {
       "min": 8.5,
@@ -180,7 +180,7 @@
       "min": 8.9,
       "median": 8.9,
       "max": 9.9,
-      "listings": 49
+      "listings": 51
     },
     "Stop Market": {
       "min": 8.9,
@@ -198,13 +198,13 @@
       "min": 6.9,
       "median": 7.9,
       "max": 10.9,
-      "listings": 255
+      "listings": 258
     },
     "Super Yuda": {
       "min": 8.5,
       "median": 10.9,
       "max": 10.9,
-      "listings": 242
+      "listings": 245
     },
     "Tiv Taam": {
       "min": 8.9,
@@ -222,7 +222,7 @@
       "min": 10.9,
       "median": 10.9,
       "max": 10.9,
-      "listings": 187
+      "listings": 200
     },
     "Yayno Bitan And Carrefour": {
       "min": 7.2,
@@ -234,19 +234,19 @@
       "min": 10.0,
       "median": 13.0,
       "max": 13.0,
-      "listings": 1646
+      "listings": 1645
     },
     "Yohananof": {
       "min": 7.9,
       "median": 7.9,
       "max": 8.9,
-      "listings": 99
+      "listings": 98
     },
     "Zol Vebegadol": {
       "min": 8.5,
       "median": 8.5,
       "max": 8.5,
-      "listings": 29
+      "listings": 30
     }
   },
   "price_by_variant": {
@@ -254,25 +254,25 @@
       "min": 7.9,
       "median": 10.9,
       "max": 10.9,
-      "listings": 355
+      "listings": 360
     },
     "full-zero": {
       "min": 6.8,
       "median": 8.9,
       "max": 14.9,
-      "listings": 424
+      "listings": 423
     },
     "green-zero": {
       "min": 6.8,
       "median": 10.5,
       "max": 13.0,
-      "listings": 469
+      "listings": 471
     },
     "mango-loco": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 814
+      "listings": 817
     },
     "monarch": {
       "min": 6.8,
@@ -281,34 +281,34 @@
       "listings": 398
     },
     "original": {
-      "min": 6.5,
+      "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1193
+      "listings": 1192
     },
     "pipeline-punch": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 538
+      "listings": 540
     },
     "rossi": {
       "min": 7.2,
       "median": 9.9,
       "max": 14.9,
-      "listings": 160
+      "listings": 161
     },
     "strawberry": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 669
+      "listings": 672
     },
     "ultra": {
       "min": 6.5,
       "median": 9.9,
       "max": 13.0,
-      "listings": 1172
+      "listings": 1173
     },
     "ultra-fiesta": {
       "min": 6.8,
@@ -320,7 +320,7 @@
       "min": 6.5,
       "median": 9.9,
       "max": 13.0,
-      "listings": 944
+      "listings": 950
     },
     "ultra-peachy-keen": {
       "min": 6.8,
@@ -331,7 +331,7 @@
   },
   "cheapest_listing": {
     "price": 6.5,
-    "variantId": "original",
+    "variantId": "ultra-paradise",
     "storeId": "rami_levy-203",
     "storeName": "אילת",
     "chain": "Rami Levy"
@@ -2295,6 +2295,29 @@
         "pipeline-punch": 9.2,
         "rossi": 9.5,
         "strawberry": 9.2,
+        "ultra": 9.9,
+        "ultra-fiesta": 8.9,
+        "ultra-paradise": 9.9,
+        "ultra-peachy-keen": 9.9
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "observations": 9976,
+      "stores": 1340,
+      "min": 6.5,
+      "median": 9.9,
+      "max": 14.9,
+      "by_variant": {
+        "aussie-lemonade": 10.9,
+        "full-zero": 8.9,
+        "green-zero": 9.9,
+        "mango-loco": 9.9,
+        "monarch": 9.9,
+        "original": 9.9,
+        "pipeline-punch": 9.9,
+        "rossi": 9.5,
+        "strawberry": 9.3,
         "ultra": 9.9,
         "ultra-fiesta": 8.9,
         "ultra-paradise": 9.9,
