@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:44:14.249936+00:00",
+  "generated_at": "2026-12-05T20:17:20.712463+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,8 +31,8 @@
     "WOLT"
   ],
   "store_count": 1425,
-  "total_observations": 2644482,
-  "observations_this_run": 9238,
+  "total_observations": 2654285,
+  "observations_this_run": 9803,
   "listings_per_variant": {
     "mango-loco": 816,
     "full-zero": 423,
@@ -49,10 +49,10 @@
     "aussie-lemonade": 361
   },
   "depletion_breakdown": {
-    "insufficient_data": 396,
-    "healthy": 3547,
-    "slowing": 4064,
-    "likely_out": 151
+    "insufficient_data": 394,
+    "slowing": 4948,
+    "healthy": 2551,
+    "likely_out": 265
   },
   "live_listings": 8158,
   "flavours_on_shelves": 13,
@@ -2326,7 +2326,7 @@
     },
     {
       "date": "2026-12-05",
-      "observations": 19899,
+      "observations": 29702,
       "stores": 1293,
       "min": 6.5,
       "median": 9.9,
