@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:13:59.042600+00:00",
+  "generated_at": "2026-12-06T11:41:16.716614+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,33 +31,33 @@
     "WOLT"
   ],
   "store_count": 1427,
-  "total_observations": 2666897,
-  "observations_this_run": 12612,
+  "total_observations": 2676335,
+  "observations_this_run": 9438,
   "listings_per_variant": {
-    "ultra": 1173,
-    "mango-loco": 824,
-    "full-zero": 427,
-    "ultra-paradise": 953,
-    "ultra-fiesta": 568,
-    "original": 1197,
-    "ultra-peachy-keen": 444,
-    "strawberry": 675,
+    "mango-loco": 816,
+    "original": 1189,
+    "ultra": 1172,
+    "ultra-paradise": 954,
+    "ultra-fiesta": 563,
+    "full-zero": 423,
+    "ultra-peachy-keen": 443,
+    "strawberry": 671,
     "rossi": 162,
-    "pipeline-punch": 542,
-    "monarch": 400,
-    "green-zero": 469,
-    "aussie-lemonade": 363
+    "pipeline-punch": 537,
+    "monarch": 399,
+    "green-zero": 467,
+    "aussie-lemonade": 361
   },
   "depletion_breakdown": {
-    "slowing": 4652,
-    "healthy": 2933,
-    "insufficient_data": 388,
-    "likely_out": 224
+    "slowing": 4921,
+    "insufficient_data": 389,
+    "likely_out": 232,
+    "healthy": 2615
   },
-  "live_listings": 8197,
+  "live_listings": 8157,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
-    "Super Pharm": 256,
+    "Super Pharm": 257,
     "Shufersal": 239,
     "Yellow": 195,
     "Dor Alon": 102,
@@ -66,7 +66,7 @@
     "Victory New Source": 62,
     "Netiv Hased": 52,
     "Tiv Taam": 44,
-    "Super Sapir": 42,
+    "Super Sapir": 41,
     "Mahsani Ashuk New Source": 40,
     "Fresh Market And Super Dosh": 39,
     "Super Yuda": 26,
@@ -114,7 +114,7 @@
       "min": 8.9,
       "median": 8.9,
       "max": 8.9,
-      "listings": 66
+      "listings": 68
     },
     "Keshet": {
       "min": 8.9,
@@ -180,7 +180,7 @@
       "min": 8.9,
       "median": 8.9,
       "max": 9.9,
-      "listings": 85
+      "listings": 50
     },
     "Stop Market": {
       "min": 8.9,
@@ -192,13 +192,13 @@
       "min": 8.5,
       "median": 10.9,
       "max": 10.9,
-      "listings": 817
+      "listings": 822
     },
     "Super Sapir": {
       "min": 6.9,
       "median": 7.9,
       "max": 10.9,
-      "listings": 270
+      "listings": 258
     },
     "Super Yuda": {
       "min": 8.5,
@@ -254,43 +254,43 @@
       "min": 7.9,
       "median": 10.9,
       "max": 10.9,
-      "listings": 363
+      "listings": 361
     },
     "full-zero": {
       "min": 6.8,
       "median": 8.9,
       "max": 14.9,
-      "listings": 427
+      "listings": 423
     },
     "green-zero": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 469
+      "listings": 467
     },
     "mango-loco": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 824
+      "listings": 816
     },
     "monarch": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 400
+      "listings": 399
     },
     "original": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1197
+      "listings": 1189
     },
     "pipeline-punch": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 542
+      "listings": 537
     },
     "rossi": {
       "min": 7.2,
@@ -302,36 +302,36 @@
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 675
+      "listings": 671
     },
     "ultra": {
       "min": 6.5,
       "median": 9.9,
       "max": 13.0,
-      "listings": 1173
+      "listings": 1172
     },
     "ultra-fiesta": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 568
+      "listings": 563
     },
     "ultra-paradise": {
       "min": 6.5,
       "median": 9.9,
       "max": 13.0,
-      "listings": 953
+      "listings": 954
     },
     "ultra-peachy-keen": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 444
+      "listings": 443
     }
   },
   "cheapest_listing": {
     "price": 6.5,
-    "variantId": "ultra",
+    "variantId": "ultra-paradise",
     "storeId": "rami_levy-203",
     "storeName": "אילת",
     "chain": "Rami Levy"
@@ -2349,21 +2349,21 @@
     },
     {
       "date": "2026-12-06",
-      "observations": 12612,
-      "stores": 1266,
+      "observations": 22050,
+      "stores": 1340,
       "min": 6.5,
-      "median": 8.9,
+      "median": 9.9,
       "max": 14.9,
       "by_variant": {
-        "aussie-lemonade": 10.0,
+        "aussie-lemonade": 10.9,
         "full-zero": 8.9,
         "green-zero": 8.9,
-        "mango-loco": 8.9,
+        "mango-loco": 9.9,
         "monarch": 9.9,
-        "original": 9.2,
+        "original": 9.9,
         "pipeline-punch": 8.9,
-        "rossi": 9.4,
-        "strawberry": 8.9,
+        "rossi": 9.5,
+        "strawberry": 9.2,
         "ultra": 9.9,
         "ultra-fiesta": 8.9,
         "ultra-paradise": 9.9,
