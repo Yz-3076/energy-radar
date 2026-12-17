@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:38:42.659092+00:00",
+  "generated_at": "2026-12-17T12:47:57.187934+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,15 +31,15 @@
     "WOLT"
   ],
   "store_count": 1442,
-  "total_observations": 2872082,
-  "observations_this_run": 7370,
+  "total_observations": 2882034,
+  "observations_this_run": 9952,
   "listings_per_variant": {
     "ultra": 1178,
     "mango-loco": 829,
-    "full-zero": 441,
     "ultra-paradise": 977,
     "ultra-fiesta": 591,
     "original": 1182,
+    "full-zero": 441,
     "ultra-peachy-keen": 446,
     "strawberry": 690,
     "rossi": 184,
@@ -49,10 +49,10 @@
     "aussie-lemonade": 372
   },
   "depletion_breakdown": {
-    "slowing": 3748,
-    "healthy": 4075,
-    "insufficient_data": 416,
-    "likely_out": 124
+    "healthy": 3472,
+    "slowing": 4300,
+    "insufficient_data": 414,
+    "likely_out": 177
   },
   "live_listings": 8363,
   "flavours_on_shelves": 13,
@@ -2602,25 +2602,25 @@
     },
     {
       "date": "2026-12-17",
-      "observations": 7370,
-      "stores": 1259,
-      "min": 6.9,
+      "observations": 17322,
+      "stores": 1360,
+      "min": 6.5,
       "median": 9.9,
       "max": 14.9,
       "by_variant": {
         "aussie-lemonade": 10.9,
         "full-zero": 8.9,
-        "green-zero": 10.9,
+        "green-zero": 10.5,
         "mango-loco": 9.9,
-        "monarch": 12.9,
-        "original": 10.9,
-        "pipeline-punch": 10.9,
-        "rossi": 9.4,
+        "monarch": 9.9,
+        "original": 9.9,
+        "pipeline-punch": 9.9,
+        "rossi": 9.3,
         "strawberry": 9.9,
-        "ultra": 10.2,
-        "ultra-fiesta": 9.9,
-        "ultra-paradise": 10.9,
-        "ultra-peachy-keen": 12.9
+        "ultra": 9.9,
+        "ultra-fiesta": 9.2,
+        "ultra-paradise": 9.9,
+        "ultra-peachy-keen": 9.9
       }
     }
   ]
