@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:23:05.943326+00:00",
+  "generated_at": "2026-12-18T09:23:18.172037+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -30,31 +30,31 @@
     "HET_COHEN_NEW_SOURCE",
     "WOLT"
   ],
-  "store_count": 1445,
-  "total_observations": 2911801,
-  "observations_this_run": 19273,
+  "store_count": 1443,
+  "total_observations": 2920699,
+  "observations_this_run": 8898,
   "listings_per_variant": {
-    "ultra": 1184,
-    "mango-loco": 839,
-    "full-zero": 450,
-    "ultra-paradise": 984,
-    "ultra-fiesta": 594,
-    "original": 1196,
-    "ultra-peachy-keen": 451,
-    "strawberry": 702,
-    "rossi": 192,
-    "pipeline-punch": 569,
-    "monarch": 430,
-    "green-zero": 496,
-    "aussie-lemonade": 390
+    "ultra": 1178,
+    "mango-loco": 831,
+    "ultra-paradise": 977,
+    "full-zero": 441,
+    "ultra-fiesta": 587,
+    "original": 1181,
+    "ultra-peachy-keen": 445,
+    "strawberry": 694,
+    "rossi": 187,
+    "pipeline-punch": 559,
+    "green-zero": 486,
+    "monarch": 423,
+    "aussie-lemonade": 370
   },
   "depletion_breakdown": {
-    "slowing": 4576,
-    "healthy": 3281,
-    "insufficient_data": 405,
-    "likely_out": 215
+    "slowing": 4314,
+    "healthy": 3457,
+    "likely_out": 184,
+    "insufficient_data": 404
   },
-  "live_listings": 8477,
+  "live_listings": 8359,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
     "Super Pharm": 256,
@@ -71,13 +71,13 @@
     "Fresh Market And Super Dosh": 39,
     "Super Yuda": 26,
     "Wolt": 25,
-    "Maayan 2000": 21,
     "Zol Vebegadol": 21,
     "City Market Kiryatgat": 21,
     "Osher Ad": 20,
     "Keshet": 19,
+    "Maayan 2000": 18,
     "Yohananof": 15,
-    "King Store": 12,
+    "King Store": 13,
     "Bareket": 11,
     "Stop Market": 9,
     "Shuk Ahir": 9,
@@ -90,7 +90,7 @@
       "min": 8.5,
       "median": 8.5,
       "max": 8.9,
-      "listings": 113
+      "listings": 81
     },
     "City Market Kiryatgat": {
       "min": 10.9,
@@ -126,13 +126,13 @@
       "min": 9.5,
       "median": 9.5,
       "max": 10.5,
-      "listings": 76
+      "listings": 64
     },
     "Maayan 2000": {
       "min": 7.5,
       "median": 8.5,
       "max": 8.5,
-      "listings": 94
+      "listings": 57
     },
     "Mahsani Ashuk New Source": {
       "min": 7.3,
@@ -162,7 +162,7 @@
       "min": 6.5,
       "median": 7.9,
       "max": 9.2,
-      "listings": 764
+      "listings": 763
     },
     "Salach Dabach": {
       "min": 7.9,
@@ -180,7 +180,7 @@
       "min": 8.9,
       "median": 8.9,
       "max": 9.9,
-      "listings": 83
+      "listings": 48
     },
     "Stop Market": {
       "min": 8.9,
@@ -192,7 +192,7 @@
       "min": 8.5,
       "median": 10.9,
       "max": 10.9,
-      "listings": 797
+      "listings": 795
     },
     "Super Sapir": {
       "min": 6.9,
@@ -222,7 +222,7 @@
       "min": 10.9,
       "median": 10.9,
       "max": 10.9,
-      "listings": 187
+      "listings": 188
     },
     "Yayno Bitan And Carrefour": {
       "min": 7.2,
@@ -251,82 +251,82 @@
   },
   "price_by_variant": {
     "aussie-lemonade": {
-      "min": 7.5,
+      "min": 7.9,
       "median": 10.9,
       "max": 10.9,
-      "listings": 390
+      "listings": 370
     },
     "full-zero": {
       "min": 6.8,
       "median": 8.9,
       "max": 10.2,
-      "listings": 450
+      "listings": 441
     },
     "green-zero": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 496
+      "listings": 486
     },
     "mango-loco": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 839
+      "listings": 831
     },
     "monarch": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 430
+      "listings": 423
     },
     "original": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1196
+      "listings": 1181
     },
     "pipeline-punch": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 569
+      "listings": 559
     },
     "rossi": {
       "min": 7.2,
       "median": 9.2,
-      "max": 14.9,
-      "listings": 192
+      "max": 13.9,
+      "listings": 187
     },
     "strawberry": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 702
+      "listings": 694
     },
     "ultra": {
       "min": 6.5,
       "median": 9.9,
-      "max": 13.0,
-      "listings": 1184
+      "max": 14.9,
+      "listings": 1178
     },
     "ultra-fiesta": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 594
+      "listings": 587
     },
     "ultra-paradise": {
       "min": 6.5,
       "median": 9.9,
       "max": 13.0,
-      "listings": 984
+      "listings": 977
     },
     "ultra-peachy-keen": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 451
+      "listings": 445
     }
   },
   "cheapest_listing": {
@@ -2625,8 +2625,8 @@
     },
     {
       "date": "2026-12-18",
-      "observations": 19273,
-      "stores": 1334,
+      "observations": 28171,
+      "stores": 1363,
       "min": 6.5,
       "median": 8.9,
       "max": 14.9,
@@ -2636,14 +2636,14 @@
         "green-zero": 8.9,
         "mango-loco": 8.9,
         "monarch": 8.9,
-        "original": 8.9,
+        "original": 9.2,
         "pipeline-punch": 8.9,
-        "rossi": 8.5,
+        "rossi": 8.9,
         "strawberry": 8.9,
-        "ultra": 8.9,
+        "ultra": 9.4,
         "ultra-fiesta": 8.9,
         "ultra-paradise": 9.5,
-        "ultra-peachy-keen": 8.9
+        "ultra-peachy-keen": 9.2
       }
     }
   ]
