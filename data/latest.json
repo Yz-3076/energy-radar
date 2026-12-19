@@ -12986,7 +12986,7 @@
         "qty": null,
         "seenAt": "2026-12-16T17:52:01.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -13015,7 +13015,7 @@
         "qty": null,
         "seenAt": "2026-12-16T08:57:13.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -13291,7 +13291,7 @@
         "qty": null,
         "seenAt": "2026-12-16T10:53:30.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -13469,7 +13469,7 @@
         "qty": null,
         "seenAt": "2026-12-16T18:10:10.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": []
@@ -14043,7 +14043,7 @@
         "qty": null,
         "seenAt": "2026-12-13T15:37:34.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       }
     ],
     "tags": []
@@ -14234,12 +14234,10 @@
         "qty": null,
         "seenAt": "2026-12-16T16:59:18.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
-    "tags": [
-      "sells_fast"
-    ]
+    "tags": []
   },
   {
     "id": "victory_new_source-79",
@@ -14369,7 +14367,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:36:38.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -14377,7 +14375,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:23:03.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -14385,7 +14383,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:36:38.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -14393,7 +14391,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:00:50.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -14409,7 +14407,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:00:50.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -14430,8 +14428,7 @@
     ],
     "tags": [
       "reliable",
-      "wide",
-      "sells_fast"
+      "wide"
     ]
   },
   {
@@ -14466,7 +14463,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:29:14.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "mango-loco",
@@ -14482,7 +14479,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:59:56.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -14554,7 +14551,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:46:19.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -14657,7 +14654,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:30:05.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-peachy-keen",
@@ -14697,7 +14694,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:10:17.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -14802,6 +14799,110 @@
     ]
   },
   {
+    "id": "rami_levy-36",
+    "chain": "Rami Levy",
+    "name": "כרמיאל",
+    "address": "היוצרים 7",
+    "city": "כרמיאל",
+    "lat": 32.9233681,
+    "lng": 35.3070568,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:43:39.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-16T17:03:39.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T09:16:04.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-12T15:17:49.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-16T09:39:29.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-16T17:24:06.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T08:58:37.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T07:44:28.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-01T16:49:14.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T22:27:43.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-14T18:32:41.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
     "id": "rami_levy-12",
     "chain": "Rami Levy",
     "name": "ביתר עלית",
@@ -14896,6 +14997,214 @@
         "price": 7.9,
         "qty": null,
         "seenAt": "2026-12-07T17:05:27.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-53",
+    "chain": "Rami Levy",
+    "name": "אריאל",
+    "address": "הבנאי 6",
+    "city": "אריאל",
+    "lat": 32.1016926,
+    "lng": 35.1735675,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-16T09:17:33.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-11T20:34:16.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-01T16:48:06.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:02.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T19:10:26.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T14:03:49.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-13T12:57:03.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-15T15:55:29.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-16T17:05:42.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-05T12:15:24.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-19T15:32:32.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-44",
+    "chain": "Rami Levy",
+    "name": "חדרה",
+    "address": "השלום 1",
+    "city": "חדרה",
+    "lat": 32.4550821,
+    "lng": 34.9061599,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T16:16:15.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T11:23:54.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T16:16:15.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-29T21:27:43.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T17:39:16.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:26:30.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T14:30:25.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-14T20:34:27.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-11T10:23:41.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T17:13:44.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T08:44:40.000",
         "source": "official_feed",
         "depletion": "slowing"
       }
@@ -15017,7 +15326,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:45:26.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -15033,7 +15342,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:45:26.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -15049,12 +15358,11 @@
         "qty": null,
         "seenAt": "2026-12-18T08:45:26.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -15145,7 +15453,7 @@
         "qty": null,
         "seenAt": "2026-12-18T14:07:17.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-peachy-keen",
@@ -15241,7 +15549,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:06:57.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -15344,6 +15652,86 @@
         "price": 7.9,
         "qty": null,
         "seenAt": "2026-11-24T15:20:10.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-25",
+    "chain": "Rami Levy",
+    "name": "מודעין ישפרו",
+    "address": "החרט 1 מרכז עינב ישפרו",
+    "city": "מודיעין-מכבים-רעות",
+    "lat": 31.8878993,
+    "lng": 34.9619728,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T16:20:10.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-06T13:15:00.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T12:04:19.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-11T17:47:11.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-18T21:15:10.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-10-07T11:33:04.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-07T11:33:07.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-16T13:16:01.000",
         "source": "official_feed",
         "depletion": "slowing"
       }
@@ -15489,7 +15877,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:52:53.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-fiesta",
@@ -15563,6 +15951,111 @@
     ]
   },
   {
+    "id": "rami_levy-15",
+    "chain": "Rami Levy",
+    "name": "נשר",
+    "address": "דרך השלום 13",
+    "city": "נשר",
+    "lat": 32.7720626,
+    "lng": 35.0450857,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:41:31.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T22:47:23.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T22:11:04.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-10T11:55:54.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T11:19:52.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T13:23:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T11:19:52.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide",
+      "sells_fast"
+    ]
+  },
+  {
     "id": "rami_levy-37",
     "chain": "Rami Levy",
     "name": "נתניה צפון (אורזים)",
@@ -15602,7 +16095,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:43:27.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -15618,7 +16111,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:38:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-peachy-keen",
@@ -15658,7 +16151,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:38:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -15787,7 +16280,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:32:58.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -15803,7 +16296,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:06:37.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -15811,7 +16304,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:18:06.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "monarch",
@@ -15835,7 +16328,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:06:37.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -15843,7 +16336,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:06:46.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -15851,7 +16344,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:08:22.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -15867,13 +16360,12 @@
         "qty": null,
         "seenAt": "2026-12-18T10:06:46.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
       "reliable",
-      "wide",
-      "sells_fast"
+      "wide"
     ]
   },
   {
@@ -15892,7 +16384,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:26:15.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -15965,110 +16457,6 @@
         "seenAt": "2026-12-14T16:42:20.000",
         "source": "official_feed",
         "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
-    "id": "rami_levy-36",
-    "chain": "Rami Levy",
-    "name": "כרמיאל",
-    "address": "היוצרים 7",
-    "city": "כרמיאל",
-    "lat": 32.9233681,
-    "lng": 35.3070568,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-16T17:03:39.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T09:16:04.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-10-12T15:17:49.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-16T09:39:29.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-16T17:24:06.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "original",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T08:58:37.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T07:44:28.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-01T16:49:14.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T22:27:43.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-14T18:32:41.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:43:39.000",
-        "source": "official_feed",
-        "depletion": "healthy"
       }
     ],
     "tags": [
@@ -16277,6 +16665,206 @@
     ]
   },
   {
+    "id": "rami_levy-22",
+    "chain": "Rami Levy",
+    "name": "כנפי נשרים",
+    "address": "כנפי נשרים 26",
+    "city": "ירושלים",
+    "lat": 31.7877666,
+    "lng": 35.1856704,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T23:08:44.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T13:45:40.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T09:45:02.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T15:14:40.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T08:33:32.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-13T21:26:35.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-13T08:49:27.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T16:42:46.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-16T20:13:47.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:45:40.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-11T11:51:42.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-61",
+    "chain": "Rami Levy",
+    "name": "כרמי גת",
+    "address": "כרמי גת",
+    "city": "קרית גת",
+    "lat": 31.6290203,
+    "lng": 34.7724283,
+    "approximate": true,
+    "shelf": [
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T11:45:29.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-08T20:23:38.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:32:09.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T11:49:30.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-16T18:51:14.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T19:58:21.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T19:58:21.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-10-04T09:01:17.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-26T10:00:30.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-02T19:17:06.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
     "id": "rami_levy-38",
     "chain": "Rami Levy",
     "name": "קרית שמונה",
@@ -16396,7 +16984,7 @@
         "qty": null,
         "seenAt": "2026-12-18T14:33:10.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -16485,102 +17073,182 @@
     ]
   },
   {
-    "id": "rami_levy-44",
+    "id": "rami_levy-724",
     "chain": "Rami Levy",
-    "name": "חדרה",
-    "address": "השלום 1",
-    "city": "חדרה",
-    "lat": 32.4550821,
-    "lng": 34.9061599,
+    "name": "קניון אבנת פתח תקווה",
+    "address": "זבוטינסקי 72",
+    "city": "פתח תקווה",
+    "lat": 32.0753596,
+    "lng": 34.845763,
     "approximate": false,
     "shelf": [
       {
-        "variantId": "original",
-        "price": 7.9,
+        "variantId": "strawberry",
+        "price": 9.2,
         "qty": null,
-        "seenAt": "2026-12-17T16:16:15.000",
+        "seenAt": "2026-12-18T12:43:17.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-17T14:19:48.000",
         "source": "official_feed",
         "depletion": "healthy"
       },
       {
         "variantId": "ultra",
-        "price": 7.5,
+        "price": 8.6,
         "qty": null,
-        "seenAt": "2026-12-17T11:23:54.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T16:16:15.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-29T21:27:43.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T17:39:16.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:26:30.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-17T14:30:25.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-14T20:34:27.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-11T10:23:41.000",
+        "seenAt": "2026-12-18T12:58:22.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
-        "price": 7.9,
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-12-17T17:13:44.000",
+        "seenAt": "2026-12-18T12:55:41.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-18T12:46:02.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-18T11:14:19.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-17T20:25:33.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-18T10:58:24.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-18T10:46:15.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
-        "price": 7.9,
+        "price": 9.2,
         "qty": null,
-        "seenAt": "2026-12-18T08:44:40.000",
+        "seenAt": "2026-12-18T13:32:53.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-11-13T16:28:49.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-728",
+    "chain": "Rami Levy",
+    "name": "שבזי ראש העין",
+    "address": "שבזי 12",
+    "city": "ראש העין",
+    "lat": 32.0821141,
+    "lng": 34.9761874,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "strawberry",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-18T11:12:38.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-03T13:52:12.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-11-03T10:03:03.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-17T19:09:42.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-04T10:15:41.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-18T12:56:33.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-18T13:18:30.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-11-17T10:18:45.000",
+        "source": "official_feed",
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -16691,102 +17359,6 @@
       "reliable",
       "wide",
       "deal_regular"
-    ]
-  },
-  {
-    "id": "rami_levy-61",
-    "chain": "Rami Levy",
-    "name": "כרמי גת",
-    "address": "כרמי גת",
-    "city": "קרית גת",
-    "lat": 31.6290203,
-    "lng": 34.7724283,
-    "approximate": true,
-    "shelf": [
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T11:45:29.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-08T20:23:38.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:32:09.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T11:49:30.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-16T18:51:14.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T19:58:21.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T19:58:21.000",
-        "source": "official_feed",
-        "depletion": "likely_out"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-10-04T09:01:17.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-26T10:00:30.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-02T19:17:06.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
     ]
   },
   {
@@ -16901,7 +17473,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:36:21.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -16909,7 +17481,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:08:53.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -17037,7 +17609,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:47:27.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -17045,7 +17617,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:16:49.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "monarch",
@@ -17053,7 +17625,7 @@
         "qty": null,
         "seenAt": "2026-12-18T09:25:51.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -17109,7 +17681,7 @@
         "qty": null,
         "seenAt": "2026-12-18T09:57:30.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -17125,7 +17697,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:32:12.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -17133,60 +17705,36 @@
     ]
   },
   {
-    "id": "rami_levy-25",
+    "id": "rami_levy-6",
     "chain": "Rami Levy",
-    "name": "מודעין ישפרו",
-    "address": "החרט 1 מרכז עינב ישפרו",
-    "city": "מודיעין-מכבים-רעות",
-    "lat": 31.8878993,
-    "lng": 34.9619728,
+    "name": "מישור אדומים",
+    "address": "איתם 1",
+    "city": "מעלה אדומים",
+    "lat": 31.792826,
+    "lng": 35.3342869,
     "approximate": false,
     "shelf": [
       {
-        "variantId": "original",
+        "variantId": "monarch",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-17T16:20:10.000",
+        "seenAt": "2026-12-18T08:38:28.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-10-06T13:15:00.000",
+        "seenAt": "2026-10-19T08:34:01.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T12:04:19.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
+        "variantId": "full-zero",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-10-11T17:47:11.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-10-18T21:15:10.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-10-07T11:33:04.000",
+        "seenAt": "2026-11-30T19:21:24.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
@@ -17194,7 +17742,39 @@
         "variantId": "mango-loco",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-16T13:16:01.000",
+        "seenAt": "2026-12-16T21:41:53.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T08:59:25.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-23T11:31:18.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-10T22:30:21.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-10T19:42:58.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
@@ -17202,7 +17782,23 @@
         "variantId": "green-zero",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-10-07T11:33:07.000",
+        "seenAt": "2026-12-18T11:50:16.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-16T16:37:19.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T08:59:25.000",
         "source": "official_feed",
         "depletion": "slowing"
       }
@@ -17267,7 +17863,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:56:23.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -17275,7 +17871,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:59:33.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-peachy-keen",
@@ -17315,7 +17911,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:05:35.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "mango-loco",
@@ -17323,7 +17919,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:59:33.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "green-zero",
@@ -17331,7 +17927,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:56:23.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -17501,6 +18097,14 @@
     "approximate": true,
     "shelf": [
       {
+        "variantId": "mango-loco",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T12:58:05.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
         "variantId": "full-zero",
         "price": 7.9,
         "qty": null,
@@ -17554,7 +18158,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:36:15.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "green-zero",
@@ -17562,7 +18166,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:04:19.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -17570,7 +18174,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:57:16.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -17579,17 +18183,113 @@
         "seenAt": "2026-12-09T11:54:13.000",
         "source": "official_feed",
         "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-55",
+    "chain": "Rami Levy",
+    "name": "רמת החייל",
+    "address": "דבורה הנביאה 127",
+    "city": "תל אביב - יפו",
+    "lat": 32.114646,
+    "lng": 34.8405054,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T11:31:57.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T11:04:11.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-08T08:24:53.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T08:32:47.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-15T10:56:44.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-10-20T15:44:51.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-11-09T12:23:04.000",
+        "source": "official_feed",
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-18T12:58:05.000",
+        "seenAt": "2026-11-16T11:02:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T10:20:17.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-17T18:49:46.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-11-24T18:17:56.000",
+        "source": "official_feed",
+        "depletion": "slowing"
       }
     ],
     "tags": [
+      "reliable",
       "wide"
     ]
   },
@@ -17795,6 +18495,111 @@
     ]
   },
   {
+    "id": "rami_levy-203",
+    "chain": "Rami Levy",
+    "name": "אילת",
+    "address": "הזגג 11",
+    "city": "אילת",
+    "lat": 29.5691553,
+    "lng": 34.9615791,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "full-zero",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T13:29:48.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T13:29:48.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T13:29:48.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "monarch",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-17T15:33:51.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 6.5,
+        "qty": null,
+        "seenAt": "2026-12-16T17:07:58.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "strawberry",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T11:11:12.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-11-16T15:03:38.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "mango-loco",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-04T11:47:29.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T13:03:24.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 6.5,
+        "qty": null,
+        "seenAt": "2026-12-18T11:11:12.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 6.8,
+        "qty": null,
+        "seenAt": "2026-12-18T10:05:57.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide",
+      "cheap"
+    ]
+  },
+  {
     "id": "rami_levy-46",
     "chain": "Rami Levy",
     "name": "רעננה",
@@ -17899,100 +18704,204 @@
     ]
   },
   {
-    "id": "rami_levy-53",
+    "id": "rami_levy-714",
     "chain": "Rami Levy",
-    "name": "אריאל",
-    "address": "הבנאי 6",
-    "city": "אריאל",
-    "lat": 32.1016926,
-    "lng": 35.1735675,
+    "name": "מגדיאל הוד השרון",
+    "address": "מגדיאל 57",
+    "city": "הוד השרון",
+    "lat": 32.1591983,
+    "lng": 34.901456,
     "approximate": false,
     "shelf": [
       {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T19:10:26.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-13T12:57:03.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
         "variantId": "strawberry",
-        "price": 7.9,
+        "price": 9.2,
         "qty": null,
-        "seenAt": "2026-11-05T12:15:24.000",
+        "seenAt": "2026-12-18T13:14:57.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
+        "variantId": "original",
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-11-19T15:32:32.000",
+        "seenAt": "2026-12-17T14:38:28.000",
         "source": "official_feed",
-        "depletion": "slowing"
+        "depletion": "healthy"
       },
       {
         "variantId": "ultra",
-        "price": 7.5,
+        "price": 8.6,
         "qty": null,
-        "seenAt": "2026-12-16T09:17:33.000",
+        "seenAt": "2026-12-17T15:01:31.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
+        "variantId": "mango-loco",
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-11-11T20:34:16.000",
+        "seenAt": "2026-12-09T15:11:11.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
-        "price": 7.9,
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-12-01T16:48:06.000",
+        "seenAt": "2026-12-10T14:58:07.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
-        "price": 7.5,
+        "price": 8.6,
         "qty": null,
-        "seenAt": "2026-12-18T13:23:02.000",
+        "seenAt": "2026-12-15T11:52:25.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-16T16:39:21.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-09T15:11:11.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "green-zero",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-13T16:36:24.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-15T16:09:19.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-09T15:11:11.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "wide"
+    ]
+  },
+  {
+    "id": "rami_levy-709",
+    "chain": "Rami Levy",
+    "name": "שבט לוי אשדוד",
+    "address": "שבט לוי 14 רובע יב",
+    "city": "אשדוד",
+    "lat": 31.7784448,
+    "lng": 34.634625,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "strawberry",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-11-05T15:35:02.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-18T14:34:14.000",
         "source": "official_feed",
         "depletion": "healthy"
       },
       {
         "variantId": "mango-loco",
-        "price": 7.9,
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-12-18T14:03:49.000",
+        "seenAt": "2026-12-07T14:38:30.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-18T13:52:57.000",
         "source": "official_feed",
         "depletion": "healthy"
       },
       {
-        "variantId": "original",
-        "price": 7.9,
+        "variantId": "ultra-paradise",
+        "price": 8.6,
         "qty": null,
-        "seenAt": "2026-12-15T15:55:29.000",
+        "seenAt": "2026-12-14T17:45:18.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-11-30T11:54:19.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 8.9,
+        "qty": null,
+        "seenAt": "2026-12-03T21:37:17.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 8.6,
+        "qty": null,
+        "seenAt": "2026-12-16T15:12:22.000",
         "source": "official_feed",
         "depletion": "healthy"
       },
       {
         "variantId": "green-zero",
-        "price": 7.9,
+        "price": 8.9,
         "qty": null,
-        "seenAt": "2026-11-16T17:05:42.000",
+        "seenAt": "2026-12-17T07:40:34.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "full-zero",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-14T17:45:18.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-peachy-keen",
+        "price": 9.2,
+        "qty": null,
+        "seenAt": "2026-12-09T20:15:59.000",
         "source": "official_feed",
         "depletion": "slowing"
       }
@@ -18146,7 +19055,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:02:26.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -18154,7 +19063,7 @@
         "qty": null,
         "seenAt": "2026-12-18T14:28:06.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -18211,86 +19120,6 @@
     ]
   },
   {
-    "id": "rami_levy-728",
-    "chain": "Rami Levy",
-    "name": "שבזי ראש העין",
-    "address": "שבזי 12",
-    "city": "ראש העין",
-    "lat": 32.0821141,
-    "lng": 34.9761874,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "strawberry",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-18T11:12:38.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-03T13:52:12.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-11-03T10:03:03.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-17T19:09:42.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-04T10:15:41.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "original",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-18T12:56:33.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-18T13:18:30.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-11-17T10:18:45.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
     "id": "rami_levy-59",
     "chain": "Rami Levy",
     "name": "רמלה",
@@ -18319,215 +19148,6 @@
     ],
     "tags": [
       "reliable",
-      "cheap"
-    ]
-  },
-  {
-    "id": "rami_levy-22",
-    "chain": "Rami Levy",
-    "name": "כנפי נשרים",
-    "address": "כנפי נשרים 26",
-    "city": "ירושלים",
-    "lat": 31.7877666,
-    "lng": 35.1856704,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "original",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T13:45:40.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T09:45:02.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T15:14:40.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T08:33:32.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-13T21:26:35.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-13T08:49:27.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-17T16:42:46.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-16T20:13:47.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:45:40.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T23:08:44.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-11T11:51:42.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
-    "id": "rami_levy-203",
-    "chain": "Rami Levy",
-    "name": "אילת",
-    "address": "הזגג 11",
-    "city": "אילת",
-    "lat": 29.5691553,
-    "lng": 34.9615791,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "full-zero",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T13:29:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T13:29:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "monarch",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-17T15:33:51.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra",
-        "price": 6.5,
-        "qty": null,
-        "seenAt": "2026-12-16T17:07:58.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T11:11:12.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-11-16T15:03:38.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T13:03:24.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 6.5,
-        "qty": null,
-        "seenAt": "2026-12-18T11:11:12.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T10:05:57.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-18T13:29:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 6.8,
-        "qty": null,
-        "seenAt": "2026-12-04T11:47:29.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide",
       "cheap"
     ]
   },
@@ -18651,7 +19271,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:56:20.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -18659,7 +19279,7 @@
         "qty": null,
         "seenAt": "2026-12-18T09:07:51.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "monarch",
@@ -18699,7 +19319,7 @@
         "qty": null,
         "seenAt": "2026-12-18T09:07:51.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -18707,7 +19327,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:33:34.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -18731,7 +19351,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:52:22.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -18755,7 +19375,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:25:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -18771,7 +19391,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:25:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "strawberry",
@@ -18787,7 +19407,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:36:03.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -18795,7 +19415,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:40:55.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -18891,7 +19511,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:03:13.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "monarch",
@@ -18899,7 +19519,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:03:57.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "green-zero",
@@ -19044,214 +19664,6 @@
     ]
   },
   {
-    "id": "rami_levy-714",
-    "chain": "Rami Levy",
-    "name": "מגדיאל הוד השרון",
-    "address": "מגדיאל 57",
-    "city": "הוד השרון",
-    "lat": 32.1591983,
-    "lng": 34.901456,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "strawberry",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-18T13:14:57.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-17T14:38:28.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-17T15:01:31.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-09T15:11:11.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-10T14:58:07.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-15T11:52:25.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-16T16:39:21.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-09T15:11:11.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-13T16:36:24.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-15T16:09:19.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-09T15:11:11.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
-    "id": "rami_levy-6",
-    "chain": "Rami Levy",
-    "name": "מישור אדומים",
-    "address": "איתם 1",
-    "city": "מעלה אדומים",
-    "lat": 31.792826,
-    "lng": 35.3342869,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T08:38:28.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-10-19T08:34:01.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-30T19:21:24.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T08:59:25.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-23T11:31:18.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "original",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-10T22:30:21.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-10T19:42:58.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T11:50:16.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-16T16:37:19.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T08:59:25.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-16T21:41:53.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
     "id": "rami_levy-14",
     "chain": "Rami Levy",
     "name": "טבריה",
@@ -19261,30 +19673,6 @@
     "lng": 35.498851,
     "approximate": false,
     "shelf": [
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-09T18:18:21.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T14:00:43.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T14:35:13.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
       {
         "variantId": "strawberry",
         "price": 7.9,
@@ -19307,7 +19695,7 @@
         "qty": null,
         "seenAt": "2026-12-18T14:00:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -19315,7 +19703,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:34:25.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -19323,7 +19711,15 @@
         "qty": null,
         "seenAt": "2026-12-18T11:18:29.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-09T18:18:21.000",
+        "source": "official_feed",
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -19331,7 +19727,7 @@
         "qty": null,
         "seenAt": "2026-12-18T14:00:43.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -19347,13 +19743,28 @@
         "qty": null,
         "seenAt": "2026-12-18T13:20:09.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-18T14:00:43.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T14:35:13.000",
+        "source": "official_feed",
+        "depletion": "slowing"
       }
     ],
     "tags": [
       "reliable",
-      "wide",
-      "sells_fast"
+      "wide"
     ]
   },
   {
@@ -19557,216 +19968,6 @@
     ]
   },
   {
-    "id": "rami_levy-15",
-    "chain": "Rami Levy",
-    "name": "נשר",
-    "address": "דרך השלום 13",
-    "city": "נשר",
-    "lat": 32.7720626,
-    "lng": 35.0450857,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-17T22:47:23.000",
-        "source": "official_feed",
-        "depletion": "likely_out"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T22:11:04.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-10T11:55:54.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:23:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T11:19:52.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:23:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:23:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T13:23:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T11:19:52.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:41:31.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:23:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide",
-      "sells_fast"
-    ]
-  },
-  {
-    "id": "rami_levy-724",
-    "chain": "Rami Levy",
-    "name": "קניון אבנת פתח תקווה",
-    "address": "זבוטינסקי 72",
-    "city": "פתח תקווה",
-    "lat": 32.0753596,
-    "lng": 34.845763,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "strawberry",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-18T12:43:17.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-17T14:19:48.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-18T12:58:22.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-18T12:55:41.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-18T12:46:02.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-18T11:14:19.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-17T20:25:33.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-18T10:58:24.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-18T10:46:15.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-18T13:32:53.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-11-13T16:28:49.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide",
-      "sells_fast"
-    ]
-  },
-  {
     "id": "rami_levy-2",
     "chain": "Rami Levy",
     "name": "בזק מחסני מזון",
@@ -19935,60 +20136,36 @@
     ]
   },
   {
-    "id": "rami_levy-55",
+    "id": "rami_levy-66",
     "chain": "Rami Levy",
-    "name": "רמת החייל",
-    "address": "דבורה הנביאה 127",
-    "city": "תל אביב - יפו",
-    "lat": 32.114646,
-    "lng": 34.8405054,
-    "approximate": false,
+    "name": "מגדל העמק",
+    "address": "כפר החורש",
+    "city": "מגדל העמק",
+    "lat": 32.701998,
+    "lng": 35.270315,
+    "approximate": true,
     "shelf": [
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-17T18:49:46.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
       {
         "variantId": "full-zero",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-11-24T18:17:56.000",
+        "seenAt": "2026-12-18T13:36:04.000",
         "source": "official_feed",
-        "depletion": "slowing"
+        "depletion": "healthy"
       },
       {
-        "variantId": "ultra",
-        "price": 7.5,
+        "variantId": "ultra-peachy-keen",
+        "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-17T11:31:57.000",
+        "seenAt": "2026-11-09T19:52:16.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       },
       {
         "variantId": "strawberry",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-18T11:04:11.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-08T08:24:53.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T08:32:47.000",
+        "seenAt": "2026-12-08T13:14:33.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
@@ -19996,23 +20173,15 @@
         "variantId": "original",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-15T10:56:44.000",
+        "seenAt": "2026-12-18T10:54:39.000",
         "source": "official_feed",
         "depletion": "healthy"
       },
       {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-10-20T15:44:51.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
+        "variantId": "ultra",
         "price": 7.5,
         "qty": null,
-        "seenAt": "2026-11-09T12:23:04.000",
+        "seenAt": "2026-12-11T10:12:23.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
@@ -20020,7 +20189,39 @@
         "variantId": "mango-loco",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-11-16T11:02:00.000",
+        "seenAt": "2026-12-18T13:30:00.000",
+        "source": "official_feed",
+        "depletion": "healthy"
+      },
+      {
+        "variantId": "pipeline-punch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-16T19:59:39.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T19:30:03.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-fiesta",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T19:30:03.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "monarch",
+        "price": 7.9,
+        "qty": null,
+        "seenAt": "2026-12-17T22:22:40.000",
         "source": "official_feed",
         "depletion": "slowing"
       },
@@ -20028,7 +20229,7 @@
         "variantId": "green-zero",
         "price": 7.9,
         "qty": null,
-        "seenAt": "2026-12-18T10:20:17.000",
+        "seenAt": "2026-12-17T17:44:36.000",
         "source": "official_feed",
         "depletion": "slowing"
       }
@@ -20439,6 +20640,45 @@
     ]
   },
   {
+    "id": "osher_ad-18",
+    "chain": "Osher Ad",
+    "name": "ביתר עילית",
+    "address": "בניין דוד 5",
+    "city": "ביתר עילית",
+    "lat": 31.7039922,
+    "lng": 35.1210804,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T20:46:59.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-17T17:47:10.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "original",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-15T11:09:18.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      }
+    ],
+    "tags": [
+      "reliable"
+    ]
+  },
+  {
     "id": "osher_ad-19",
     "chain": "Osher Ad",
     "name": "עפולה",
@@ -20454,7 +20694,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:01:55.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -20462,7 +20702,7 @@
         "qty": null,
         "seenAt": "2026-12-18T09:26:04.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -20470,12 +20710,34 @@
         "qty": null,
         "seenAt": "2026-12-18T09:26:04.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
+    ]
+  },
+  {
+    "id": "osher_ad-28",
+    "chain": "Osher Ad",
+    "name": "שמגר",
+    "address": "שמגר 16",
+    "city": "ירושלים",
+    "lat": 31.7946815,
+    "lng": 35.2085894,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "mango-loco",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-09-29T16:51:14.000",
+        "source": "official_feed",
+        "depletion": "insufficient_data"
+      }
+    ],
+    "tags": [
+      "reliable"
     ]
   },
   {
@@ -20494,7 +20756,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:26:23.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -20543,7 +20805,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:18:07.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -20575,7 +20837,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:02:53.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -20583,7 +20845,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:50:05.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -20596,7 +20858,7 @@
     ],
     "tags": [
       "reliable",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
@@ -20623,7 +20885,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:26:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -20631,13 +20893,13 @@
         "qty": null,
         "seenAt": "2026-12-18T12:01:27.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
       "cheap",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
@@ -20656,7 +20918,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:29:54.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -20664,7 +20926,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:29:54.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -20672,12 +20934,12 @@
         "qty": null,
         "seenAt": "2026-12-18T10:41:32.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
@@ -20696,7 +20958,7 @@
         "qty": null,
         "seenAt": "2026-12-18T11:51:31.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -20704,7 +20966,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:49:28.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -20712,13 +20974,52 @@
         "qty": null,
         "seenAt": "2026-12-18T08:19:33.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
-      "cheap",
-      "sells_fast"
+      "cheap"
+    ]
+  },
+  {
+    "id": "osher_ad-10",
+    "chain": "Osher Ad",
+    "name": "פתח תקווה - סגולה",
+    "address": "בן ציון גליס 30",
+    "city": "פתח תקווה",
+    "lat": 32.104716,
+    "lng": 34.892747,
+    "approximate": false,
+    "shelf": [
+      {
+        "variantId": "original",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T11:16:46.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      },
+      {
+        "variantId": "ultra",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T11:16:46.000",
+        "source": "official_feed",
+        "depletion": "slowing"
+      },
+      {
+        "variantId": "ultra-paradise",
+        "price": 7.5,
+        "qty": null,
+        "seenAt": "2026-12-18T11:16:46.000",
+        "source": "official_feed",
+        "depletion": "likely_out"
+      }
+    ],
+    "tags": [
+      "reliable",
+      "runs_out"
     ]
   },
   {
@@ -20737,7 +21038,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:15:16.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -20745,7 +21046,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:15:16.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -20753,12 +21054,12 @@
         "qty": null,
         "seenAt": "2026-12-18T11:31:01.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
@@ -20777,7 +21078,7 @@
         "qty": null,
         "seenAt": "2026-12-18T10:06:19.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -20785,7 +21086,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:24:45.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -20797,8 +21098,7 @@
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -20896,7 +21196,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:22:54.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -20912,75 +21212,53 @@
         "qty": null,
         "seenAt": "2026-12-18T11:15:40.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
       "cheap",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
-    "id": "osher_ad-18",
+    "id": "osher_ad-29",
     "chain": "Osher Ad",
-    "name": "ביתר עילית",
-    "address": "בניין דוד 5",
-    "city": "ביתר עילית",
-    "lat": 31.7039922,
-    "lng": 35.1210804,
+    "name": "קרית ים",
+    "address": "גולדה מאיר 2",
+    "city": "קרית ים",
+    "lat": 32.8561893,
+    "lng": 35.0768452,
     "approximate": false,
     "shelf": [
       {
         "variantId": "ultra",
         "price": 7.5,
         "qty": null,
-        "seenAt": "2026-12-17T20:46:59.000",
+        "seenAt": "2026-12-18T10:42:18.000",
         "source": "official_feed",
-        "depletion": "slowing"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
         "price": 7.5,
         "qty": null,
-        "seenAt": "2026-12-17T17:47:10.000",
+        "seenAt": "2026-12-18T12:53:16.000",
         "source": "official_feed",
-        "depletion": "slowing"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
         "price": 7.5,
         "qty": null,
-        "seenAt": "2026-12-15T11:09:18.000",
+        "seenAt": "2026-12-18T12:53:16.000",
         "source": "official_feed",
-        "depletion": "slowing"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
-      "reliable"
-    ]
-  },
-  {
-    "id": "osher_ad-28",
-    "chain": "Osher Ad",
-    "name": "שמגר",
-    "address": "שמגר 16",
-    "city": "ירושלים",
-    "lat": 31.7946815,
-    "lng": 35.2085894,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "mango-loco",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-09-29T16:51:14.000",
-        "source": "official_feed",
-        "depletion": "insufficient_data"
-      }
-    ],
-    "tags": [
-      "reliable"
+      "reliable",
+      "runs_out"
     ]
   },
   {
@@ -21015,7 +21293,7 @@
         "qty": null,
         "seenAt": "2026-12-18T12:41:01.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
@@ -21039,7 +21317,7 @@
         "qty": null,
         "seenAt": "2026-12-18T13:15:22.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -21055,92 +21333,11 @@
         "qty": null,
         "seenAt": "2026-12-18T13:15:22.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
-    ]
-  },
-  {
-    "id": "osher_ad-29",
-    "chain": "Osher Ad",
-    "name": "קרית ים",
-    "address": "גולדה מאיר 2",
-    "city": "קרית ים",
-    "lat": 32.8561893,
-    "lng": 35.0768452,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T10:42:18.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T12:53:16.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "original",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T12:53:16.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "sells_fast"
-    ]
-  },
-  {
-    "id": "osher_ad-10",
-    "chain": "Osher Ad",
-    "name": "פתח תקווה - סגולה",
-    "address": "בן ציון גליס 30",
-    "city": "פתח תקווה",
-    "lat": 32.104716,
-    "lng": 34.892747,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "original",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T11:16:46.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T11:16:46.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-18T11:16:46.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -21493,7 +21690,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "slowing"
@@ -31912,7 +32109,7 @@
         "variantId": "original",
         "price": 9.4,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "slowing"
@@ -32477,7 +32674,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:49:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -32532,7 +32729,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:38:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -32691,12 +32888,10 @@
         "qty": null,
         "seenAt": "2026-12-17T13:01:00.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       }
     ],
-    "tags": [
-      "runs_out"
-    ]
+    "tags": []
   },
   {
     "id": "super_sapir-39",
@@ -32753,7 +32948,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:02:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -32777,7 +32972,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:02:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -32801,7 +32996,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:02:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "full-zero",
@@ -32814,7 +33009,8 @@
     ],
     "tags": [
       "reliable",
-      "wide"
+      "wide",
+      "runs_out"
     ]
   },
   {
@@ -32833,7 +33029,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:36:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -32865,7 +33061,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:34:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -32873,7 +33069,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:21:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -32930,7 +33126,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:13:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -32946,7 +33142,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:13:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "mango-loco",
@@ -32962,7 +33158,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:03:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -32999,7 +33195,8 @@
     ],
     "tags": [
       "reliable",
-      "wide"
+      "wide",
+      "runs_out"
     ]
   },
   {
@@ -33081,7 +33278,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:47:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -33097,7 +33294,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:47:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -33207,7 +33404,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:04:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -33223,7 +33420,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:00:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -33325,7 +33522,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:15:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -33333,7 +33530,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:51:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -33341,7 +33538,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:51:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "green-zero",
@@ -33357,12 +33554,12 @@
         "qty": null,
         "seenAt": "2026-12-18T06:51:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       }
     ],
     "tags": [
       "reliable",
-      "sells_fast"
+      "runs_out"
     ]
   },
   {
@@ -33397,7 +33594,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:01:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "pipeline-punch",
@@ -33651,7 +33848,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:16:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "mango-loco",
@@ -33659,7 +33856,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:16:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -33695,7 +33892,8 @@
       }
     ],
     "tags": [
-      "reliable"
+      "reliable",
+      "runs_out"
     ]
   },
   {
@@ -33722,7 +33920,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:16:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -33842,7 +34040,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:23:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -33850,7 +34048,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:23:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -33858,7 +34056,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:04:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -33866,12 +34064,11 @@
         "qty": null,
         "seenAt": "2026-12-18T07:23:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -33914,7 +34111,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:07:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -33987,7 +34184,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:27:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -34051,7 +34248,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:14:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -34059,7 +34256,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:14:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -34155,7 +34352,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:54:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -34217,7 +34414,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:08:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -34265,7 +34462,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:08:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -34289,7 +34486,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:48:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -34313,7 +34510,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:48:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -34345,7 +34542,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:37:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -34433,7 +34630,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:34:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -34441,7 +34638,7 @@
         "qty": null,
         "seenAt": "2026-12-18T06:58:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -34457,7 +34654,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:34:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -34465,7 +34662,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:57:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "green-zero",
@@ -34473,7 +34670,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:34:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -34481,13 +34678,12 @@
         "qty": null,
         "seenAt": "2026-12-18T07:34:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
       "reliable",
-      "wide",
-      "sells_fast"
+      "wide"
     ]
   },
   {
@@ -34506,7 +34702,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:15:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra",
@@ -34530,7 +34726,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:15:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-fiesta",
@@ -34562,7 +34758,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:15:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -34696,7 +34892,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:33:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -34704,7 +34900,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:33:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "ultra-paradise",
@@ -34823,7 +35019,7 @@
         "qty": null,
         "seenAt": "2026-12-18T00:55:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "mango-loco",
@@ -34839,7 +35035,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:50:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra-paradise",
@@ -34871,7 +35067,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:50:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -34904,7 +35100,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:38:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "mango-loco",
@@ -34912,7 +35108,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:11:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -34943,7 +35139,7 @@
         "qty": null,
         "seenAt": "2026-12-18T08:00:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "original",
@@ -35551,7 +35747,7 @@
         "qty": null,
         "seenAt": "2026-12-16T14:59:00.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -35938,7 +36134,7 @@
         "qty": null,
         "seenAt": "2026-12-17T15:17:00.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       },
       {
         "variantId": "full-zero",
@@ -36881,7 +37077,7 @@
         "qty": null,
         "seenAt": "2026-12-18T07:11:00.000",
         "source": "official_feed",
-        "depletion": "insufficient_data"
+        "depletion": "healthy"
       },
       {
         "variantId": "ultra",
@@ -37877,7 +38073,7 @@
         "variantId": "ultra-fiesta",
         "price": 8.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "likely_out"
@@ -38191,7 +38387,7 @@
         "qty": null,
         "seenAt": "2026-12-17T17:57:00.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "likely_out"
       },
       {
         "variantId": "ultra",
@@ -38278,7 +38474,7 @@
         "qty": null,
         "seenAt": "2026-12-01T10:10:00.000",
         "source": "official_feed",
-        "depletion": "likely_out"
+        "depletion": "slowing"
       },
       {
         "variantId": "pipeline-punch",
@@ -38940,12 +39136,11 @@
         "qty": null,
         "seenAt": "2026-12-16T08:43:11.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -39057,7 +39252,7 @@
         "qty": null,
         "seenAt": "2026-12-16T14:42:34.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -39259,7 +39454,7 @@
         "qty": null,
         "seenAt": "2026-12-16T15:10:44.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -39392,12 +39587,11 @@
         "qty": null,
         "seenAt": "2026-12-16T19:28:18.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -39447,7 +39641,7 @@
         "qty": null,
         "seenAt": "2026-12-16T20:15:55.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -39455,12 +39649,11 @@
         "qty": null,
         "seenAt": "2026-12-16T14:26:51.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -39487,12 +39680,11 @@
         "qty": null,
         "seenAt": "2026-12-16T19:41:17.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
-      "reliable",
-      "sells_fast"
+      "reliable"
     ]
   },
   {
@@ -39683,7 +39875,7 @@
         "qty": null,
         "seenAt": "2026-12-16T16:44:54.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -39745,7 +39937,7 @@
         "qty": null,
         "seenAt": "2026-12-16T17:13:54.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       }
     ],
     "tags": [
@@ -39822,7 +40014,7 @@
         "qty": null,
         "seenAt": "2026-12-16T14:48:50.000",
         "source": "official_feed",
-        "depletion": "healthy"
+        "depletion": "slowing"
       },
       {
         "variantId": "original",
@@ -40176,7 +40368,7 @@
         "variantId": "original",
         "price": 8.5,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "slowing"
@@ -40318,7 +40510,7 @@
         "variantId": "original",
         "price": 8.5,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "slowing"
@@ -40453,11 +40645,12 @@
         "qty": null,
         "seenAt": "2026-12-17T07:33:00.000",
         "source": "official_feed",
-        "depletion": "insufficient_data"
+        "depletion": "healthy"
       }
     ],
     "tags": [
-      "reliable"
+      "reliable",
+      "sells_fast"
     ]
   },
   {
@@ -41182,7 +41375,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41191,7 +41384,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41200,7 +41393,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41209,7 +41402,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41218,7 +41411,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41227,7 +41420,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41236,7 +41429,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41262,7 +41455,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41271,7 +41464,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41280,7 +41473,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41289,7 +41482,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41298,7 +41491,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41307,7 +41500,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41316,7 +41509,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41342,7 +41535,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41351,7 +41544,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41360,7 +41553,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41369,7 +41562,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41378,7 +41571,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41387,7 +41580,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41396,7 +41589,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41405,7 +41598,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41432,7 +41625,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41441,7 +41634,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41450,7 +41643,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41459,7 +41652,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41468,7 +41661,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41477,7 +41670,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41486,7 +41679,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41512,7 +41705,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41521,7 +41714,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41530,7 +41723,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41539,7 +41732,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41548,7 +41741,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41557,7 +41750,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41566,7 +41759,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41575,7 +41768,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41602,7 +41795,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41611,7 +41804,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41620,7 +41813,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41629,7 +41822,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41638,7 +41831,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41647,7 +41840,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41656,7 +41849,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41665,7 +41858,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41692,7 +41885,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41701,7 +41894,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41710,7 +41903,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41719,7 +41912,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41728,7 +41921,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41737,7 +41930,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41746,7 +41939,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41772,7 +41965,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41781,7 +41974,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41790,7 +41983,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41799,7 +41992,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41808,7 +42001,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41817,7 +42010,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41843,7 +42036,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41852,7 +42045,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41861,7 +42054,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41870,7 +42063,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41879,7 +42072,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41888,7 +42081,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41897,7 +42090,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41906,7 +42099,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41933,7 +42126,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41942,7 +42135,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41951,7 +42144,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41960,7 +42153,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41969,7 +42162,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41978,7 +42171,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -41987,7 +42180,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42013,7 +42206,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42022,7 +42215,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42031,7 +42224,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42040,7 +42233,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42049,7 +42242,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42058,7 +42251,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42067,7 +42260,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42076,7 +42269,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42103,7 +42296,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42112,7 +42305,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42121,7 +42314,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42130,7 +42323,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42139,7 +42332,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42148,7 +42341,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42157,7 +42350,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42166,7 +42359,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42193,7 +42386,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42202,7 +42395,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42211,7 +42404,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42220,7 +42413,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42229,7 +42422,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42238,7 +42431,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42247,7 +42440,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42256,7 +42449,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42283,7 +42476,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42292,7 +42485,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42301,7 +42494,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42310,7 +42503,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42319,7 +42512,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42328,7 +42521,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42337,7 +42530,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42363,7 +42556,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42372,7 +42565,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42381,7 +42574,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42390,7 +42583,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42399,7 +42592,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42408,7 +42601,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42417,7 +42610,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42426,7 +42619,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42453,7 +42646,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42462,7 +42655,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42471,7 +42664,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42480,7 +42673,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42489,7 +42682,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42498,7 +42691,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42507,7 +42700,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42516,7 +42709,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42543,7 +42736,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42552,7 +42745,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42561,7 +42754,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42570,7 +42763,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42579,7 +42772,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42588,7 +42781,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42597,7 +42790,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42623,7 +42816,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42632,7 +42825,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42641,7 +42834,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42650,7 +42843,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42659,7 +42852,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42668,7 +42861,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42677,7 +42870,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42686,7 +42879,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42713,7 +42906,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42722,7 +42915,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42731,7 +42924,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42740,7 +42933,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42749,7 +42942,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42758,7 +42951,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42767,7 +42960,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42776,7 +42969,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42803,7 +42996,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42812,7 +43005,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42821,7 +43014,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42830,7 +43023,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42839,7 +43032,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42848,7 +43041,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42857,7 +43050,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42866,7 +43059,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42893,7 +43086,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42902,7 +43095,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42911,7 +43104,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42920,7 +43113,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42929,7 +43122,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42938,7 +43131,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42947,7 +43140,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42956,7 +43149,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42983,7 +43176,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -42992,7 +43185,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43001,7 +43194,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43010,7 +43203,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43019,7 +43212,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43028,7 +43221,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43037,7 +43230,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43046,7 +43239,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43073,7 +43266,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43082,7 +43275,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43091,7 +43284,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43100,7 +43293,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43109,7 +43302,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43118,7 +43311,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43127,7 +43320,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43136,7 +43329,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43163,7 +43356,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43172,7 +43365,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43181,7 +43374,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43190,7 +43383,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43199,7 +43392,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43208,7 +43401,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43217,7 +43410,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43226,7 +43419,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43253,7 +43446,7 @@
         "variantId": "ultra-fiesta",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43262,7 +43455,7 @@
         "variantId": "strawberry",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43271,7 +43464,7 @@
         "variantId": "ultra",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43280,7 +43473,7 @@
         "variantId": "aussie-lemonade",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43289,7 +43482,7 @@
         "variantId": "original",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43298,7 +43491,7 @@
         "variantId": "ultra-paradise",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43307,7 +43500,7 @@
         "variantId": "pipeline-punch",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43316,7 +43509,7 @@
         "variantId": "green-zero",
         "price": 10.9,
         "qty": null,
-        "seenAt": "2026-12-19T11:49:31.598639+00:00",
+        "seenAt": "2026-12-19T16:53:51.844621+00:00",
         "source": "official_feed",
         "noSaleTime": true,
         "depletion": "insufficient_data"
@@ -43325,110 +43518,6 @@
     "delivery": true,
     "tags": [
       "delivery",
-      "reliable",
-      "wide"
-    ]
-  },
-  {
-    "id": "rami_levy-66",
-    "chain": "Rami Levy",
-    "name": "מגדל העמק",
-    "address": "כפר החורש",
-    "city": "מגדל העמק",
-    "lat": 32.701998,
-    "lng": 35.270315,
-    "approximate": true,
-    "shelf": [
-      {
-        "variantId": "pipeline-punch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-16T19:59:39.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-17T19:30:03.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T19:30:03.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T22:22:40.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-17T17:44:36.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-11-09T19:52:16.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-08T13:14:33.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "original",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T10:54:39.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "ultra",
-        "price": 7.5,
-        "qty": null,
-        "seenAt": "2026-12-11T10:12:23.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:36:04.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 7.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:30:00.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      }
-    ],
-    "tags": [
       "reliable",
       "wide"
     ]
@@ -43897,110 +43986,6 @@
         "seenAt": "2026-11-12T18:22:33.000",
         "source": "official_feed",
         "depletion": "slowing"
-      }
-    ],
-    "tags": [
-      "reliable",
-      "wide"
-    ]
-  },
-  {
-    "id": "rami_levy-709",
-    "chain": "Rami Levy",
-    "name": "שבט לוי אשדוד",
-    "address": "שבט לוי 14 רובע יב",
-    "city": "אשדוד",
-    "lat": 31.7784448,
-    "lng": 34.634625,
-    "approximate": false,
-    "shelf": [
-      {
-        "variantId": "ultra-peachy-keen",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-09T20:15:59.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "strawberry",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-11-05T15:35:02.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "mango-loco",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-07T14:38:30.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-paradise",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-14T17:45:18.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra-fiesta",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-11-30T11:54:19.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "monarch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-03T21:37:17.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "original",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-16T15:12:22.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "green-zero",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-17T07:40:34.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "full-zero",
-        "price": 9.2,
-        "qty": null,
-        "seenAt": "2026-12-14T17:45:18.000",
-        "source": "official_feed",
-        "depletion": "slowing"
-      },
-      {
-        "variantId": "ultra",
-        "price": 8.6,
-        "qty": null,
-        "seenAt": "2026-12-18T14:34:14.000",
-        "source": "official_feed",
-        "depletion": "healthy"
-      },
-      {
-        "variantId": "pipeline-punch",
-        "price": 8.9,
-        "qty": null,
-        "seenAt": "2026-12-18T13:52:57.000",
-        "source": "official_feed",
-        "depletion": "healthy"
       }
     ],
     "tags": [
