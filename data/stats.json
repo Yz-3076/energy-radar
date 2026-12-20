@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:08:36.624010+00:00",
+  "generated_at": "2026-12-20T21:24:55.597590+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,7 +31,7 @@
     "WOLT"
   ],
   "store_count": 1436,
-  "total_observations": 2969693,
+  "total_observations": 2972706,
   "observations_this_run": 3013,
   "listings_per_variant": {
     "ultra": 1165,
@@ -49,9 +49,9 @@
     "green-zero": 486
   },
   "depletion_breakdown": {
-    "slowing": 4960,
-    "likely_out": 360,
-    "healthy": 2611,
+    "slowing": 4963,
+    "likely_out": 358,
+    "healthy": 2610,
     "insufficient_data": 398
   },
   "live_listings": 8329,
@@ -2671,7 +2671,7 @@
     },
     {
       "date": "2026-12-20",
-      "observations": 9644,
+      "observations": 12657,
       "stores": 861,
       "min": 6.5,
       "median": 9.9,
