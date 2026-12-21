@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:08:28.966937+00:00",
+  "generated_at": "2026-12-21T14:52:21.498250+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -30,31 +30,31 @@
     "HET_COHEN_NEW_SOURCE",
     "WOLT"
   ],
-  "store_count": 1437,
-  "total_observations": 2975778,
-  "observations_this_run": 3072,
+  "store_count": 1439,
+  "total_observations": 2981750,
+  "observations_this_run": 5972,
   "listings_per_variant": {
-    "ultra": 1165,
+    "ultra": 1166,
     "ultra-paradise": 977,
     "ultra-fiesta": 584,
-    "original": 1169,
+    "original": 1170,
     "full-zero": 442,
     "mango-loco": 829,
     "ultra-peachy-keen": 444,
-    "strawberry": 691,
+    "strawberry": 693,
     "rossi": 188,
-    "pipeline-punch": 561,
-    "aussie-lemonade": 376,
+    "pipeline-punch": 560,
     "monarch": 424,
-    "green-zero": 485
+    "green-zero": 485,
+    "aussie-lemonade": 376
   },
   "depletion_breakdown": {
-    "slowing": 4643,
-    "healthy": 3009,
-    "insufficient_data": 396,
-    "likely_out": 287
+    "slowing": 4385,
+    "healthy": 3277,
+    "insufficient_data": 391,
+    "likely_out": 285
   },
-  "live_listings": 8335,
+  "live_listings": 8338,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
     "Super Pharm": 253,
@@ -63,7 +63,7 @@
     "Dor Alon": 102,
     "Rami Levy": 79,
     "Yayno Bitan And Carrefour": 73,
-    "Victory New Source": 60,
+    "Victory New Source": 62,
     "Netiv Hased": 52,
     "Tiv Taam": 44,
     "Super Sapir": 41,
@@ -216,7 +216,7 @@
       "min": 8.9,
       "median": 8.9,
       "max": 9.9,
-      "listings": 102
+      "listings": 106
     },
     "Wolt": {
       "min": 10.9,
@@ -240,7 +240,7 @@
       "min": 7.9,
       "median": 7.9,
       "max": 8.9,
-      "listings": 97
+      "listings": 96
     },
     "Zol Vebegadol": {
       "min": 8.5,
@@ -284,13 +284,13 @@
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1169
+      "listings": 1170
     },
     "pipeline-punch": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 561
+      "listings": 560
     },
     "rossi": {
       "min": 7.2,
@@ -302,13 +302,13 @@
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 691
+      "listings": 693
     },
     "ultra": {
       "min": 6.5,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1165
+      "listings": 1166
     },
     "ultra-fiesta": {
       "min": 6.8,
@@ -2694,25 +2694,25 @@
     },
     {
       "date": "2026-12-21",
-      "observations": 3072,
-      "stores": 809,
+      "observations": 9044,
+      "stores": 1013,
       "min": 6.9,
       "median": 9.9,
       "max": 14.9,
       "by_variant": {
         "aussie-lemonade": 10.9,
         "full-zero": 8.9,
-        "green-zero": 8.9,
-        "mango-loco": 8.9,
-        "monarch": 8.9,
+        "green-zero": 9.5,
+        "mango-loco": 9.9,
+        "monarch": 9.9,
         "original": 9.9,
-        "pipeline-punch": 8.9,
+        "pipeline-punch": 9.5,
         "rossi": 8.9,
         "strawberry": 8.9,
         "ultra": 9.9,
         "ultra-fiesta": 9.9,
         "ultra-paradise": 9.9,
-        "ultra-peachy-keen": 9.4
+        "ultra-peachy-keen": 9.9
       }
     }
   ]
