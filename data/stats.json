@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:23:49.777236+00:00",
+  "generated_at": "2026-12-27T12:59:30.729452+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,8 +31,8 @@
     "WOLT"
   ],
   "store_count": 1442,
-  "total_observations": 3108614,
-  "observations_this_run": 5493,
+  "total_observations": 3114142,
+  "observations_this_run": 5528,
   "listings_per_variant": {
     "ultra-paradise": 987,
     "ultra-fiesta": 591,
@@ -49,9 +49,9 @@
     "aussie-lemonade": 381
   },
   "depletion_breakdown": {
-    "healthy": 2977,
-    "slowing": 4759,
-    "likely_out": 253,
+    "slowing": 5174,
+    "likely_out": 367,
+    "healthy": 2448,
     "insufficient_data": 377
   },
   "live_listings": 8366,
@@ -2832,8 +2832,8 @@
     },
     {
       "date": "2026-12-27",
-      "observations": 5493,
-      "stores": 1033,
+      "observations": 11021,
+      "stores": 1034,
       "min": 6.9,
       "median": 9.9,
       "max": 14.9,
