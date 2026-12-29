@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:53:01.143679+00:00",
+  "generated_at": "2026-12-29T17:05:56.225931+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,30 +31,30 @@
     "WOLT"
   ],
   "store_count": 1440,
-  "total_observations": 3152156,
-  "observations_this_run": 5215,
+  "total_observations": 3160157,
+  "observations_this_run": 8001,
   "listings_per_variant": {
     "ultra": 1148,
-    "mango-loco": 828,
+    "mango-loco": 830,
     "full-zero": 452,
-    "ultra-paradise": 984,
-    "ultra-fiesta": 591,
-    "original": 1179,
+    "ultra-paradise": 985,
+    "ultra-fiesta": 589,
+    "original": 1178,
     "ultra-peachy-keen": 444,
     "rossi": 189,
-    "strawberry": 688,
+    "strawberry": 687,
     "pipeline-punch": 560,
-    "monarch": 424,
-    "green-zero": 490,
+    "monarch": 425,
+    "green-zero": 491,
     "aussie-lemonade": 383
   },
   "depletion_breakdown": {
-    "slowing": 4176,
-    "healthy": 3651,
-    "insufficient_data": 367,
-    "likely_out": 166
+    "slowing": 3957,
+    "healthy": 3876,
+    "insufficient_data": 369,
+    "likely_out": 159
   },
-  "live_listings": 8360,
+  "live_listings": 8361,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
     "Super Pharm": 248,
@@ -162,7 +162,7 @@
       "min": 6.5,
       "median": 7.9,
       "max": 9.2,
-      "listings": 763
+      "listings": 764
     },
     "Salach Dabach": {
       "min": 7.9,
@@ -266,25 +266,25 @@
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 490
+      "listings": 491
     },
     "mango-loco": {
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 828
+      "listings": 830
     },
     "monarch": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 424
+      "listings": 425
     },
     "original": {
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 1179
+      "listings": 1178
     },
     "pipeline-punch": {
       "min": 6.8,
@@ -302,7 +302,7 @@
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 688
+      "listings": 687
     },
     "ultra": {
       "min": 6.5,
@@ -314,13 +314,13 @@
       "min": 6.8,
       "median": 9.9,
       "max": 13.0,
-      "listings": 591
+      "listings": 589
     },
     "ultra-paradise": {
       "min": 6.5,
       "median": 9.9,
       "max": 14.9,
-      "listings": 984
+      "listings": 985
     },
     "ultra-peachy-keen": {
       "min": 6.8,
@@ -2878,25 +2878,25 @@
     },
     {
       "date": "2026-12-29",
-      "observations": 5215,
-      "stores": 1029,
-      "min": 6.9,
-      "median": 9.9,
+      "observations": 13216,
+      "stores": 1110,
+      "min": 6.5,
+      "median": 8.9,
       "max": 14.9,
       "by_variant": {
         "aussie-lemonade": 10.9,
         "full-zero": 8.9,
-        "green-zero": 9.5,
-        "mango-loco": 9.9,
-        "monarch": 9.9,
-        "original": 9.9,
+        "green-zero": 8.9,
+        "mango-loco": 8.9,
+        "monarch": 8.9,
+        "original": 9.5,
         "pipeline-punch": 8.9,
         "rossi": 8.9,
         "strawberry": 8.9,
         "ultra": 9.9,
-        "ultra-fiesta": 9.9,
+        "ultra-fiesta": 8.9,
         "ultra-paradise": 9.9,
-        "ultra-peachy-keen": 9.9
+        "ultra-peachy-keen": 9.2
       }
     }
   ]
