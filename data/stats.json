@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:05:56.225931+00:00",
+  "generated_at": "2026-12-29T23:24:07.417318+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,8 +31,8 @@
     "WOLT"
   ],
   "store_count": 1440,
-  "total_observations": 3160157,
-  "observations_this_run": 8001,
+  "total_observations": 3164792,
+  "observations_this_run": 4635,
   "listings_per_variant": {
     "ultra": 1148,
     "mango-loco": 830,
@@ -49,10 +49,10 @@
     "aussie-lemonade": 383
   },
   "depletion_breakdown": {
-    "slowing": 3957,
-    "healthy": 3876,
-    "insufficient_data": 369,
-    "likely_out": 159
+    "slowing": 4226,
+    "healthy": 3506,
+    "insufficient_data": 368,
+    "likely_out": 261
   },
   "live_listings": 8361,
   "flavours_on_shelves": 13,
@@ -2878,18 +2878,18 @@
     },
     {
       "date": "2026-12-29",
-      "observations": 13216,
-      "stores": 1110,
+      "observations": 17851,
+      "stores": 1111,
       "min": 6.5,
-      "median": 8.9,
+      "median": 9.5,
       "max": 14.9,
       "by_variant": {
         "aussie-lemonade": 10.9,
         "full-zero": 8.9,
         "green-zero": 8.9,
-        "mango-loco": 8.9,
+        "mango-loco": 9.5,
         "monarch": 8.9,
-        "original": 9.5,
+        "original": 9.9,
         "pipeline-punch": 8.9,
         "rossi": 8.9,
         "strawberry": 8.9,
