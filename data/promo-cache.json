@@ -7065,7 +7065,7 @@
     }
   },
   "DOR_ALON:652": {
-    "fetchedAt": "2026-12-29T07:40:57.210065+00:00",
+    "fetchedAt": "2026-12-30T06:48:45.105286+00:00",
     "promos": {
       "green-zero": [
         {
@@ -12923,8 +12923,21 @@
     "promos": {}
   },
   "MAAYAN_2000:4": {
-    "fetchedAt": "2026-12-29T07:40:49.954598+00:00",
-    "promos": {}
+    "fetchedAt": "2026-12-30T06:48:34.364346+00:00",
+    "promos": {
+      "mango-loco": [
+        {
+          "clubOnly": false,
+          "description": "משקה אנרגיה מונסטר 500 מ\"ל 2 ב12.00",
+          "discountRate": null,
+          "endsAt": "2027-01-31T00:00:00.000",
+          "maxQuantity": null,
+          "minQuantity": 2,
+          "startsAt": "2026-12-30T00:00:00.000",
+          "terms": null
+        }
+      ]
+    }
   },
   "MAAYAN_2000:40": {
     "fetchedAt": "2026-12-29T17:56:02.577087+00:00",
@@ -13647,7 +13660,7 @@
     "promos": {}
   },
   "SHUFERSAL:1": {
-    "fetchedAt": "2026-12-29T07:40:48.377378+00:00",
+    "fetchedAt": "2026-12-30T06:48:32.820540+00:00",
     "promos": {}
   },
   "SHUFERSAL:101": {
@@ -14512,7 +14525,7 @@
     "promos": {}
   },
   "SHUFERSAL:489": {
-    "fetchedAt": "2026-12-26T10:27:21.005394+00:00",
+    "fetchedAt": "2026-12-30T06:48:32.756337+00:00",
     "promos": {}
   },
   "SHUFERSAL:49": {
@@ -14525,6 +14538,10 @@
   },
   "SHUFERSAL:50": {
     "fetchedAt": "2026-12-29T17:49:43.543815+00:00",
+    "promos": {}
+  },
+  "SHUFERSAL:51": {
+    "fetchedAt": "2026-12-30T06:48:32.714162+00:00",
     "promos": {}
   },
   "SHUFERSAL:511": {
@@ -15793,6 +15810,10 @@
   },
   "SUPER_SAPIR:53": {
     "fetchedAt": "2026-12-29T17:54:07.219803+00:00",
+    "promos": {}
+  },
+  "SUPER_SAPIR:54": {
+    "fetchedAt": "2026-12-30T06:48:34.709273+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:6": {
