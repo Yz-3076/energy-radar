@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:18:07.257655+00:00",
+  "generated_at": "2026-12-31T21:18:40.247116+00:00",
   "chains_covered": [
     "SHUFERSAL",
     "VICTORY_NEW_SOURCE",
@@ -31,30 +31,30 @@
     "WOLT"
   ],
   "store_count": 1441,
-  "total_observations": 3212870,
-  "observations_this_run": 7731,
+  "total_observations": 3221163,
+  "observations_this_run": 8293,
   "listings_per_variant": {
     "ultra": 1147,
     "mango-loco": 834,
+    "full-zero": 453,
     "ultra-paradise": 988,
     "ultra-fiesta": 592,
     "original": 1191,
-    "full-zero": 453,
     "ultra-peachy-keen": 442,
     "rossi": 192,
     "aussie-lemonade": 383,
     "strawberry": 689,
     "pipeline-punch": 570,
-    "green-zero": 489,
-    "monarch": 425
+    "monarch": 426,
+    "green-zero": 489
   },
   "depletion_breakdown": {
-    "slowing": 4477,
-    "healthy": 3379,
-    "insufficient_data": 393,
-    "likely_out": 146
+    "slowing": 4510,
+    "healthy": 3332,
+    "insufficient_data": 390,
+    "likely_out": 164
   },
-  "live_listings": 8395,
+  "live_listings": 8396,
   "flavours_on_shelves": 13,
   "stores_per_chain": {
     "Super Pharm": 248,
@@ -162,7 +162,7 @@
       "min": 6.5,
       "median": 7.9,
       "max": 9.2,
-      "listings": 764
+      "listings": 765
     },
     "Salach Dabach": {
       "min": 7.9,
@@ -278,7 +278,7 @@
       "min": 6.8,
       "median": 9.9,
       "max": 14.9,
-      "listings": 425
+      "listings": 426
     },
     "original": {
       "min": 6.8,
@@ -2924,7 +2924,7 @@
     },
     {
       "date": "2026-12-31",
-      "observations": 14458,
+      "observations": 22751,
       "stores": 1131,
       "min": 6.5,
       "median": 8.9,
@@ -2939,7 +2939,7 @@
         "pipeline-punch": 8.9,
         "rossi": 8.9,
         "strawberry": 8.9,
-        "ultra": 9.9,
+        "ultra": 9.5,
         "ultra-fiesta": 8.9,
         "ultra-paradise": 9.9,
         "ultra-peachy-keen": 8.9
