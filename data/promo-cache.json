@@ -7077,7 +7077,7 @@
     }
   },
   "DOR_ALON:652": {
-    "fetchedAt": "2026-12-31T06:50:51.279230+00:00",
+    "fetchedAt": "2027-01-01T07:19:12.976680+00:00",
     "promos": {
       "green-zero": [
         {
@@ -14019,7 +14019,7 @@
     }
   },
   "MAAYAN_2000:28": {
-    "fetchedAt": "2026-12-31T06:50:41.086121+00:00",
+    "fetchedAt": "2027-01-01T07:19:04.741454+00:00",
     "promos": {
       "aussie-lemonade": [
         {
@@ -14143,7 +14143,7 @@
     "promos": {}
   },
   "MAAYAN_2000:4": {
-    "fetchedAt": "2026-12-31T06:50:40.965537+00:00",
+    "fetchedAt": "2027-01-01T07:19:06.228717+00:00",
     "promos": {
       "mango-loco": [
         {
@@ -14160,8 +14160,21 @@
     }
   },
   "MAAYAN_2000:40": {
-    "fetchedAt": "2026-12-31T01:15:04.353172+00:00",
-    "promos": {}
+    "fetchedAt": "2027-01-01T07:19:06.736331+00:00",
+    "promos": {
+      "ultra-paradise": [
+        {
+          "clubOnly": false,
+          "description": "משקה אנרגיה מונסטר 500 מ\"ל 2 ב12.00",
+          "discountRate": null,
+          "endsAt": "2027-01-31T00:00:00.000",
+          "maxQuantity": null,
+          "minQuantity": 2,
+          "startsAt": "2026-12-30T00:00:00.000",
+          "terms": null
+        }
+      ]
+    }
   },
   "MAAYAN_2000:43": {
     "fetchedAt": "2026-12-31T15:05:51.869195+00:00",
@@ -14372,8 +14385,21 @@
     }
   },
   "MAAYAN_2000:63": {
-    "fetchedAt": "2026-12-31T01:15:04.745846+00:00",
-    "promos": {}
+    "fetchedAt": "2027-01-01T07:19:04.577237+00:00",
+    "promos": {
+      "original": [
+        {
+          "clubOnly": false,
+          "description": "משקה אנרגיה מונסטר 500 מ\"ל 2 ב12.00",
+          "discountRate": null,
+          "endsAt": "2027-01-31T00:00:00.000",
+          "maxQuantity": null,
+          "minQuantity": 2,
+          "startsAt": "2026-12-30T00:00:00.000",
+          "terms": null
+        }
+      ]
+    }
   },
   "MAAYAN_2000:64": {
     "fetchedAt": "2026-12-31T01:15:04.767491+00:00",
@@ -15115,7 +15141,7 @@
     "promos": {}
   },
   "SHUFERSAL:1": {
-    "fetchedAt": "2026-12-31T06:50:39.328539+00:00",
+    "fetchedAt": "2027-01-01T07:19:03.177846+00:00",
     "promos": {}
   },
   "SHUFERSAL:101": {
@@ -15831,6 +15857,10 @@
     "fetchedAt": "2026-12-31T14:59:06.725184+00:00",
     "promos": {}
   },
+  "SHUFERSAL:353": {
+    "fetchedAt": "2027-01-01T07:19:03.226170+00:00",
+    "promos": {}
+  },
   "SHUFERSAL:354": {
     "fetchedAt": "2026-12-31T14:59:52.396741+00:00",
     "promos": {}
@@ -15980,7 +16010,7 @@
     "promos": {}
   },
   "SHUFERSAL:489": {
-    "fetchedAt": "2026-12-31T06:50:39.197508+00:00",
+    "fetchedAt": "2027-01-01T07:19:03.351895+00:00",
     "promos": {}
   },
   "SHUFERSAL:49": {
@@ -15996,7 +16026,7 @@
     "promos": {}
   },
   "SHUFERSAL:51": {
-    "fetchedAt": "2026-12-31T06:50:39.244783+00:00",
+    "fetchedAt": "2027-01-01T07:19:03.289384+00:00",
     "promos": {}
   },
   "SHUFERSAL:511": {
@@ -17268,7 +17298,7 @@
     "promos": {}
   },
   "SUPER_SAPIR:54": {
-    "fetchedAt": "2026-12-31T06:50:41.363788+00:00",
+    "fetchedAt": "2027-01-01T07:19:05.205271+00:00",
     "promos": {}
   },
   "SUPER_SAPIR:6": {
