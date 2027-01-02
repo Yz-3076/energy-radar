@@ -14034,7 +14034,7 @@
     }
   },
   "MAAYAN_2000:20": {
-    "fetchedAt": "2026-12-31T01:15:06.752194+00:00",
+    "fetchedAt": "2027-01-02T00:53:44.281394+00:00",
     "promos": {}
   },
   "MAAYAN_2000:27": {
@@ -14165,38 +14165,12 @@
     "promos": {}
   },
   "MAAYAN_2000:35": {
-    "fetchedAt": "2026-12-31T21:57:24.434120+00:00",
-    "promos": {
-      "pipeline-punch": [
-        {
-          "clubOnly": false,
-          "description": "משקה אנרגיה מונסטר 500 מ\"ל 2 ב12.00",
-          "discountRate": null,
-          "endsAt": "2027-01-31T00:00:00.000",
-          "maxQuantity": null,
-          "minQuantity": 2,
-          "startsAt": "2026-12-30T00:00:00.000",
-          "terms": null
-        }
-      ]
-    }
+    "fetchedAt": "2027-01-02T00:53:44.633355+00:00",
+    "promos": {}
   },
   "MAAYAN_2000:38": {
-    "fetchedAt": "2026-12-31T01:15:04.803363+00:00",
-    "promos": {
-      "aussie-lemonade": [
-        {
-          "clubOnly": false,
-          "description": "משקה אנרגיה מונסטר 500 מ\"ל 2 ב12.00",
-          "discountRate": null,
-          "endsAt": "2027-01-31T00:00:00.000",
-          "maxQuantity": null,
-          "minQuantity": 2,
-          "startsAt": "2026-12-30T00:00:00.000",
-          "terms": null
-        }
-      ]
-    }
+    "fetchedAt": "2027-01-02T00:53:44.604589+00:00",
+    "promos": {}
   },
   "MAAYAN_2000:39": {
     "fetchedAt": "2026-09-13T23:33:33.888610+00:00",
@@ -14283,7 +14257,7 @@
     }
   },
   "MAAYAN_2000:45": {
-    "fetchedAt": "2026-12-31T01:15:04.090640+00:00",
+    "fetchedAt": "2027-01-02T00:53:44.493185+00:00",
     "promos": {}
   },
   "MAAYAN_2000:5": {
@@ -14498,7 +14472,7 @@
     }
   },
   "MAAYAN_2000:64": {
-    "fetchedAt": "2026-12-31T01:15:04.767491+00:00",
+    "fetchedAt": "2027-01-02T00:53:44.307584+00:00",
     "promos": {}
   },
   "MAAYAN_2000:7": {
@@ -15317,7 +15291,7 @@
     "promos": {}
   },
   "SHUFERSAL:123": {
-    "fetchedAt": "2026-12-31T21:57:22.873280+00:00",
+    "fetchedAt": "2027-01-02T00:53:43.214033+00:00",
     "promos": {}
   },
   "SHUFERSAL:124": {
@@ -16331,11 +16305,11 @@
     "promos": {}
   },
   "SHUFERSAL:87": {
-    "fetchedAt": "2026-12-31T21:57:22.982857+00:00",
+    "fetchedAt": "2027-01-02T00:53:42.922738+00:00",
     "promos": {}
   },
   "SHUFERSAL:89": {
-    "fetchedAt": "2026-12-31T21:57:22.748636+00:00",
+    "fetchedAt": "2027-01-02T00:53:43.063220+00:00",
     "promos": {}
   },
   "SHUFERSAL:9": {
